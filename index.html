@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="id"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgroSmart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="hero">
+<div class="overlay"></div>
+<div class="hero-content">
+<h1>🌿 AgroSmart</h1>
+<p>Website Jadwal Irigasi Sederhana untuk Pertanian yang Lebih Efisien</p>
+<a href="#cek" class="btn">Mulai Sekarang</a>
+</div>
+</header>
+
+<section class="section">
+<h2>Mengapa AgroSmart?</h2>
+<div class="cards">
+<div class="card"><span>💧</span><h3>Hemat Air</h3><p>Mengurangi pemborosan air dengan jadwal penyiraman yang tepat.</p></div>
+<div class="card"><span>📅</span><h3>Jadwal Tepat</h3><p>Rekomendasi berdasarkan jenis dan umur tanaman.</p></div>
+<div class="card"><span>🌱</span><h3>Mudah Digunakan</h3><p>Dapat diakses kapan saja melalui HP atau laptop.</p></div>
+</div>
+</section>
+
+<section class="calculator" id="cek">
+<h2>🔍 Cek Jadwal Irigasi</h2>
+<select id="tanaman">
+<option value="padi">🌾 Padi</option>
+<option value="jagung">🌽 Jagung</option>
+</select>
+<input type="number" id="umur" placeholder="Masukkan umur tanaman (minggu)">
+<button onclick="cekIrigasi()">Dapatkan Rekomendasi</button>
+<div id="hasil"></div>
+</section>
+
+<section class="section">
+<h2>Cara Kerja Sistem</h2>
+<div class="timeline">
+<div>1️⃣ Input jenis tanaman dan umur tanaman</div>
+<div>2️⃣ Sistem memproses data berdasarkan aturan</div>
+<div>3️⃣ Rekomendasi jadwal irigasi ditampilkan</div>
+<div>4️⃣ Petani menerapkan di lapangan</div>
+</div>
+</section>
+
+<footer>© 2026 AgroSmart | Smart Irrigation for Better Farming 🌾</footer>
+<script src="script.js"></script>
+</body></html>
